@@ -9,8 +9,8 @@ All analytical steps are kept in a **single R script**, divided into numbered se
 | Path | Purpose |
 | --- | --- |
 | `PALAECO.R` | Data checks, profiles, CA, Ward clustering and sensitivity checks. |
-| `RAW_DATA/PALAECO.xlsx` | Input workbook, to be added separately. |
-| `OUT/` | Generated figures, tables, model objects and software information. |
+| `RAW_DATA/PALAECO.xlsx` | Included input workbook for the comparative analysis. |
+| `OUT/` | Included study outputs: figures, tables, model objects and software information. |
 
 Paths are relative to `RANDERO`; no personal computer path is required. `OUT` is a sibling of `RAW_DATA`.
 
@@ -24,7 +24,7 @@ install.packages(c("dplyr", "tidyr", "readxl", "ggplot2",
 ```
 
 1. Download or clone the repository.
-2. Place the input workbook in `RANDERO/RAW_DATA/` and name it `PALAECO.xlsx`.
+2. Keep the supplied workbook at `RANDERO/RAW_DATA/PALAECO.xlsx`. If using another workbook, update `file_path` in section **01.01**.
 3. In RStudio, create a project from the existing `RANDERO` directory. Open `PALAECO.R`. The working directory must be `RANDERO`, rather than the parent repository folder.
 4. Review the settings in section **01.01**, then execute the numbered sections in sequence in the same R session.
 
@@ -59,7 +59,7 @@ The counting unit is the **active zone**, rather than the artefact. Activity col
 
 With the supplied setting `na_as_zero <- TRUE`, missing activity values are reported and replaced with zero. Keep this setting only if a blank cell means a recorded absence. If blanks mean unknown information, use `FALSE` and resolve them before proceeding.
 
-The workbook is not included in this initial code upload and will be added separately. Reproducing the study results requires the original workbook.
+The input workbook and study outputs are included in this repository. The first worksheet contains 29 assemblages; 22 meet the default inclusion threshold of at least 30 active zones. Cova del Randero (`RA`) contains 97 active zones. Re-running the workflow regenerates the outputs from the supplied data.
 
 ## Analytical steps
 
