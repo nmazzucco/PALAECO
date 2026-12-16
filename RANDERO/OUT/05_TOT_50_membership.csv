@@ -1,0 +1,30 @@
+"Assemblage","Site","Code","TOT","Included_base","Included_alternative","Base_group","Alternative_group"
+"Cueva de Chaves_CH","Cueva de Chaves","CH",281,TRUE,TRUE,1,1
+"La Draga_DR","La Draga","DR",253,TRUE,TRUE,1,1
+"La Lampara_LA","La Lampara","LA",62,TRUE,TRUE,1,1
+"Vale Pincel I_VP","Vale Pincel I","VP",88,TRUE,TRUE,2,2
+"Revilla del Campo_RE","Revilla del Campo","RE",73,TRUE,TRUE,1,1
+"Abrigo de la Dehesa_DE","Abrigo de la Dehesa","DE",60,TRUE,TRUE,3,3
+"Cova del Vidre_VI","Cova del Vidre","VI",34,TRUE,FALSE,3,NA
+"Espluga de la Puyascada_PY","Espluga de la Puyascada","PY",32,TRUE,FALSE,1,NA
+"Cova dels Trocs I_TRI","Cova dels Trocs I","TRI",38,TRUE,FALSE,2,NA
+"Cova dels Trocs II_TRII","Cova dels Trocs II","TRII",27,FALSE,FALSE,NA,NA
+"Cova del Sardo_SA","Cova del Sardo","SA",9,FALSE,FALSE,NA,NA
+"Le Baratin_BA","Le Baratin","BA",119,TRUE,TRUE,4,4
+"Cova del Tai couche 1_TAGC1","Cova del Tai couche 1","TAGC1",57,TRUE,TRUE,4,4
+"Cova del Tai couche 2_TAGC2","Cova del Tai couche 2","TAGC2",25,FALSE,FALSE,NA,NA
+"Abri Pendimun couche 15_PIC15","Abri Pendimun couche 15","PIC15",27,FALSE,FALSE,NA,NA
+"Cueva del Toro-IV_TO-IV","Cueva del Toro-IV","TO-IV",72,TRUE,TRUE,3,3
+"Cueva Muercielagos de Zuheros_ZU","Cueva Muercielagos de Zuheros","ZU",24,FALSE,FALSE,NA,NA
+"Los Castillejos_CAJ","Los Castillejos","CAJ",88,TRUE,TRUE,3,3
+"Abrigo de Atxoste_AT","Abrigo de Atxoste","AT",259,TRUE,TRUE,3,3
+"La Atalaya_AY","La Atalaya","AY",69,TRUE,TRUE,2,2
+"Sant Pau del Camp-Se_SA-S","Sant Pau del Camp-Se","SA-S",71,TRUE,TRUE,1,1
+"Sant Pau del Camp-Fo_SA-F","Sant Pau del Camp-Fo","SA-F",67,TRUE,TRUE,1,1
+"Los Cascajos_CAS","Los Cascajos","CAS",138,TRUE,TRUE,1,1
+"Casas Novas_CN","Casas Novas","CN",25,FALSE,FALSE,NA,NA
+"Castillo Doña Mencia_DM","Castillo Doña Mencia","DM",39,TRUE,FALSE,3,NA
+"Penedo Gordo_PG","Penedo Gordo","PG",6,FALSE,FALSE,NA,NA
+"Valmayor XI_VL","Valmayor XI","VL",36,TRUE,FALSE,3,NA
+"Guixeres de Vilobí-A_GU-A","Guixeres de Vilobí-A","GU-A",116,TRUE,TRUE,3,3
+"Cova del Randero_RA","Cova del Randero","RA",97,TRUE,TRUE,2,1

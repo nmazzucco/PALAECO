@@ -1,0 +1,23 @@
+"Assemblage","Site","Code","Label","TOT","Reference_cluster","Full_axes_cluster","Identical_membership_relations","Changed_pair_relations","Agreement_fraction"
+"Cueva de Chaves_CH","Cueva de Chaves","CH","CH",281,1,1,FALSE,2,0.904761904761905
+"La Draga_DR","La Draga","DR","DR",253,1,1,FALSE,2,0.904761904761905
+"La Lampara_LA","La Lampara","LA","LA",62,1,1,FALSE,2,0.904761904761905
+"Vale Pincel I_VP","Vale Pincel I","VP","VP",88,2,2,FALSE,2,0.904761904761905
+"Revilla del Campo_RE","Revilla del Campo","RE","RE",73,1,1,FALSE,2,0.904761904761905
+"Abrigo de la Dehesa_DE","Abrigo de la Dehesa","DE","DE",60,3,3,TRUE,0,1
+"Cova del Vidre_VI","Cova del Vidre","VI","VI",34,3,3,TRUE,0,1
+"Espluga de la Puyascada_PY","Espluga de la Puyascada","PY","PY",32,1,1,FALSE,2,0.904761904761905
+"Cova dels Trocs I_TRI","Cova dels Trocs I","TRI","TRI",38,2,1,FALSE,10,0.523809523809524
+"Le Baratin_BA","Le Baratin","BA","BA",119,4,4,TRUE,0,1
+"Cova del Tai couche 1_TAGC1","Cova del Tai couche 1","TAGC1","TAGC1",57,4,4,TRUE,0,1
+"Cueva del Toro-IV_TO-IV","Cueva del Toro-IV","TO-IV","TO-IV",72,3,3,TRUE,0,1
+"Los Castillejos_CAJ","Los Castillejos","CAJ","CAJ",88,3,3,TRUE,0,1
+"Abrigo de Atxoste_AT","Abrigo de Atxoste","AT","AT",259,3,3,TRUE,0,1
+"La Atalaya_AY","La Atalaya","AY","AY",69,2,2,FALSE,2,0.904761904761905
+"Sant Pau del Camp-Se_SA-S","Sant Pau del Camp-Se","SA-S","SA-S",71,1,1,FALSE,2,0.904761904761905
+"Sant Pau del Camp-Fo_SA-F","Sant Pau del Camp-Fo","SA-F","SA-F",67,1,1,FALSE,2,0.904761904761905
+"Los Cascajos_CAS","Los Cascajos","CAS","CAS",138,1,1,FALSE,2,0.904761904761905
+"Castillo Doña Mencia_DM","Castillo Doña Mencia","DM","DM",39,3,3,TRUE,0,1
+"Valmayor XI_VL","Valmayor XI","VL","VL",36,3,3,TRUE,0,1
+"Guixeres de Vilobí-A_GU-A","Guixeres de Vilobí-A","GU-A","GU-A",116,3,3,TRUE,0,1
+"Cova del Randero_RA","Cova del Randero","RA","RA",97,2,1,FALSE,10,0.523809523809524

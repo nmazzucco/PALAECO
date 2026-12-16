@@ -1,0 +1,8 @@
+"Excel_row","Site","Code","BU","HA","HCB","HP","SK","HS","HUN","MIN","PWC","TOT","Assemblage","N_missing_activities","Activity_total","Total_difference","Tot_matches","Status"
+11,"Cova dels Trocs II","TRII",8,0,0,13,0,0,1,3,2,27,"Cova dels Trocs II_TRII",0,27,0,TRUE,"Excluded: below threshold"
+12,"Cova del Sardo","SA",2,0,0,4,0,0,3,0,0,9,"Cova del Sardo_SA",0,9,0,TRUE,"Excluded: below threshold"
+15,"Cova del Tai couche 2","TAGC2",4,0,0,0,8,3,0,5,5,25,"Cova del Tai couche 2_TAGC2",0,25,0,TRUE,"Excluded: below threshold"
+16,"Abri Pendimun couche 15","PIC15",2,0,0,0,7,2,1,15,0,27,"Abri Pendimun couche 15_PIC15",0,27,0,TRUE,"Excluded: below threshold"
+18,"Cueva Muercielagos de Zuheros","ZU",17,0,3,3,1,0,0,0,0,24,"Cueva Muercielagos de Zuheros_ZU",0,24,0,TRUE,"Excluded: below threshold"
+25,"Casas Novas","CN",5,0,0,0,3,0,16,0,1,25,"Casas Novas_CN",0,25,0,TRUE,"Excluded: below threshold"
+27,"Penedo Gordo","PG",1,1,0,1,1,2,0,0,0,6,"Penedo Gordo_PG",0,6,0,TRUE,"Excluded: below threshold"

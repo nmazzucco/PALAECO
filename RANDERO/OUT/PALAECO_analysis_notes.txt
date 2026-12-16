@@ -1,0 +1,7 @@
+Main result: correspondence analysis of nine separate functional activities.
+Follow-ups: heatmap, separate HP/SK profiles and complete profile distances.
+Ward clustering: three groups as an editable descriptive starting point; inspect silhouettes and dimension stability.
+One alternative sample-size threshold is summarized in tables.
+Removed: four-sector aggregation/CA, combined CA figure, observed diversity indices, count-weighting comparison and redundant sensitivity plots.
+Figures are PNG only. Previous outputs already present in OUT are not removed.
+Completed: 2026-12-16 14:55:42.342002
