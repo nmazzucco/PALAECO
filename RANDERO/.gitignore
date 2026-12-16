@@ -1,0 +1,17 @@
+# R and RStudio local state
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+*.Rproj
+
+# Temporary Excel lock files
+~$*.xlsx
+
+# Generated analysis outputs; keep the directory in Git
+/OUT/*
+!/OUT/.gitkeep
+
+# Operating-system metadata
+.DS_Store
+Thumbs.db
